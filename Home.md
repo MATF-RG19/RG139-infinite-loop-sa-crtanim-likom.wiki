@@ -18,3 +18,7 @@ Also added left movement ond key press 'a' and right movement on key press 'd'.
 Added colision detection, random obstical positioning on plane and implemented infinite run.
 ![](https://github.com/MATF-RG19/RG139-infinite-loop-sa-crtanim-likom/blob/master/screenshots/week4.png)
 
+## Week 5
+Added stone and apple models, added scoring and set collision behaviour.
+![](https://github.com/MATF-RG19/RG139-infinite-loop-sa-crtanim-likom/blob/master/screenshots/week5.png)
+
