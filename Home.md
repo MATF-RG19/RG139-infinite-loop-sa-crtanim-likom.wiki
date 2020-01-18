@@ -8,9 +8,13 @@ Added function for basic model loading and mouse movement for debugging. Models 
 ![](https://github.com/MATF-RG19/RG139-infinite-loop-sa-crtanim-likom/blob/master/screenshots/week2.png)
 
 ## Week 3
-Added added animation infinity run, starting on key press 'g'.
+Added animation infinity run, starting on key press 'g'.
 Also added left movement ond key press 'a' and right movement on key press 'd'.
 [Video](https://github.com/MATF-RG19/RG139-infinite-loop-sa-crtanim-likom/blob/master/videos/week3.mp4)
 ![](https://github.com/MATF-RG19/RG139-infinite-loop-sa-crtanim-likom/blob/master/screenshots/week3a.png)
 ![](https://github.com/MATF-RG19/RG139-infinite-loop-sa-crtanim-likom/blob/master/screenshots/week3b.png)
+
+##Week 4
+Added colision detection, random obstical positioning on plane and implemented infinite run.
+![](https://github.com/MATF-RG19/RG139-infinite-loop-sa-crtanim-likom/blob/master/screenshots/week4.png)
 
