@@ -22,3 +22,8 @@ Added colision detection, random obstical positioning on plane and implemented i
 Added stone and apple models, added scoring and set collision behaviour.
 ![](https://github.com/MATF-RG19/RG139-infinite-loop-sa-crtanim-likom/blob/master/screenshots/week5.png)
 
+## Week 6
+Added textures
+![](https://github.com/MATF-RG19/RG139-infinite-loop-sa-crtanim-likom/blob/master/screenshots/week6a.png)
+![](https://github.com/MATF-RG19/RG139-infinite-loop-sa-crtanim-likom/blob/master/screenshots/week6b.png)
+
