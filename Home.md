@@ -14,7 +14,7 @@ Also added left movement ond key press 'a' and right movement on key press 'd'.
 ![](https://github.com/MATF-RG19/RG139-infinite-loop-sa-crtanim-likom/blob/master/screenshots/week3a.png)
 ![](https://github.com/MATF-RG19/RG139-infinite-loop-sa-crtanim-likom/blob/master/screenshots/week3b.png)
 
-##Week 4
+## Week 4
 Added colision detection, random obstical positioning on plane and implemented infinite run.
 ![](https://github.com/MATF-RG19/RG139-infinite-loop-sa-crtanim-likom/blob/master/screenshots/week4.png)
 
